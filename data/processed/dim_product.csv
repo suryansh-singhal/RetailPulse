@@ -1,0 +1,115 @@
+product_key,product_id,product_name,category,subcategory,avg_unit_price
+1,FUR-BO-0001,Vedic Bookshelf Elite,Furniture,Bookcases,4530.13
+2,FUR-BO-0002,Vedic Wall Rack Elite,Furniture,Bookcases,4801.19
+3,FUR-BO-0003,Kraftly Library Shelf Classic,Furniture,Bookcases,6735.25
+4,FUR-BO-0004,Oakridge Library Shelf One,Furniture,Bookcases,5513.5
+5,FUR-BO-0005,Meridian Display Cabinet Neo,Furniture,Bookcases,12220.12
+6,FUR-BO-0006,Zenix Wall Rack Lite,Furniture,Bookcases,10031.64
+7,FUR-CH-0001,Trident Mesh Office Chair Plus,Furniture,Chairs,12827.83
+8,FUR-CH-0002,Solis Ergonomic Chair Pro,Furniture,Chairs,10993.25
+9,FUR-CH-0003,Oakridge Visitor Chair Elite,Furniture,Chairs,19182.57
+10,FUR-CH-0004,Meridian Visitor Chair Prime,Furniture,Chairs,3594.23
+11,FUR-CH-0005,Kraftly Visitor Chair One,Furniture,Chairs,5769.5
+12,FUR-CH-0006,Trident Executive Chair Plus,Furniture,Chairs,14179.57
+13,FUR-CH-0007,Urbano Executive Chair One,Furniture,Chairs,4364.68
+14,FUR-CH-0008,Nexa Mesh Office Chair Classic,Furniture,Chairs,14303.88
+15,FUR-FU-0001,Meridian Desk Lamp One,Furniture,Furnishings,536.31
+16,FUR-FU-0002,Meridian Wall Clock Elite,Furniture,Furnishings,1549.42
+17,FUR-FU-0003,Brightly Wall Clock Prime,Furniture,Furnishings,2007.21
+18,FUR-FU-0004,Brightly Desk Lamp Lite,Furniture,Furnishings,459.95
+19,FUR-FU-0005,Trident Wall Clock One,Furniture,Furnishings,1568.58
+20,FUR-FU-0006,Brightly Photo Frame Classic,Furniture,Furnishings,1947.6
+21,FUR-FU-0007,Urbano Photo Frame One,Furniture,Furnishings,1200.64
+22,FUR-FU-0008,Zenix Wall Clock Plus,Furniture,Furnishings,356.61
+23,FUR-TA-0001,Oakridge Conference Table Pro,Furniture,Tables,20603.29
+24,FUR-TA-0002,Tessera Standing Desk One,Furniture,Tables,26807.85
+25,FUR-TA-0003,Pavo Conference Table Prime,Furniture,Tables,6621.01
+26,FUR-TA-0004,Nexa Standing Desk Elite,Furniture,Tables,6055.23
+27,FUR-TA-0005,Pavo Study Table Plus,Furniture,Tables,20083.61
+28,FUR-TA-0006,Pavo Work Desk Prime,Furniture,Tables,9364.66
+29,OFF-AP-0001,Pavo Room Heater Plus,Office Supplies,Appliances,4934.82
+30,OFF-AP-0002,Pavo Room Heater Pro,Office Supplies,Appliances,1739.16
+31,OFF-AP-0003,Solis Paper Shredder Prime,Office Supplies,Appliances,2230.37
+32,OFF-AP-0004,Trident Water Dispenser Lite,Office Supplies,Appliances,2096.24
+33,OFF-AP-0005,Zenix Water Dispenser Elite,Office Supplies,Appliances,6564.16
+34,OFF-AP-0006,Pavo Air Purifier Classic,Office Supplies,Appliances,8266.08
+35,OFF-AP-0007,Solis Air Purifier Pro,Office Supplies,Appliances,2681.23
+36,OFF-AR-0001,Tessera Colour Pencils Plus,Office Supplies,Art,234.47
+37,OFF-AR-0002,Zenix Marker Set Lite,Office Supplies,Art,244.67
+38,OFF-AR-0003,Tessera Colour Pencils One,Office Supplies,Art,183.77
+39,OFF-AR-0004,Zenix Colour Pencils Elite,Office Supplies,Art,66.77
+40,OFF-AR-0005,Vedic Marker Set Classic,Office Supplies,Art,566.16
+41,OFF-AR-0006,Meridian Colour Pencils Neo,Office Supplies,Art,178.12
+42,OFF-BI-0001,Zenix Lever Arch File Neo,Office Supplies,Binders,150.02
+43,OFF-BI-0002,Solis Presentation Binder Pro,Office Supplies,Binders,156.07
+44,OFF-BI-0003,Solis Lever Arch File Plus,Office Supplies,Binders,177.54
+45,OFF-BI-0004,Trident Clip Binder One,Office Supplies,Binders,344.29
+46,OFF-BI-0005,Aurelia Lever Arch File Plus,Office Supplies,Binders,445.81
+47,OFF-BI-0006,Meridian Lever Arch File Pro,Office Supplies,Binders,133.57
+48,OFF-BI-0007,Meridian Clip Binder Elite,Office Supplies,Binders,111.2
+49,OFF-BI-0008,Vedic Presentation Binder Prime,Office Supplies,Binders,133.75
+50,OFF-EN-0001,Aurelia Document Envelope Neo,Office Supplies,Envelopes,432.85
+51,OFF-EN-0002,Meridian Window Envelope Max,Office Supplies,Envelopes,277.73
+52,OFF-EN-0003,Solis Padded Envelope Max,Office Supplies,Envelopes,178.1
+53,OFF-EN-0004,Pavo Padded Envelope Plus,Office Supplies,Envelopes,290.28
+54,OFF-EN-0005,Pavo Window Envelope Elite,Office Supplies,Envelopes,77.39
+55,OFF-FA-0001,Nexa Push Pins Neo,Office Supplies,Fasteners,55.66
+56,OFF-FA-0002,Zenix Stapler Pins One,Office Supplies,Fasteners,44.5
+57,OFF-FA-0003,Oakridge Stapler Pins Plus,Office Supplies,Fasteners,44.68
+58,OFF-FA-0004,Brightly Stapler Pins Lite,Office Supplies,Fasteners,210.95
+59,OFF-FA-0005,Tessera Push Pins Max,Office Supplies,Fasteners,66.75
+60,OFF-LA-0001,Brightly Address Labels Max,Office Supplies,Labels,134.59
+61,OFF-LA-0002,Meridian Barcode Labels Max,Office Supplies,Labels,223.47
+62,OFF-LA-0003,Trident Label Roll Classic,Office Supplies,Labels,300.03
+63,OFF-LA-0004,Vedic Barcode Labels Neo,Office Supplies,Labels,72.44
+64,OFF-LA-0005,Vedic Label Roll Max,Office Supplies,Labels,61.33
+65,OFF-PA-0001,Vedic Sticky Notes Prime,Office Supplies,Paper,150.25
+66,OFF-PA-0002,Aurelia A4 Copier Paper Max,Office Supplies,Paper,234.6
+67,OFF-PA-0003,Brightly Notebook Neo,Office Supplies,Paper,378.24
+68,OFF-PA-0004,Urbano Notebook Neo,Office Supplies,Paper,139.12
+69,OFF-PA-0005,Zenix Legal Pad Neo,Office Supplies,Paper,658.19
+70,OFF-PA-0006,Zenix Sticky Notes One,Office Supplies,Paper,510.94
+71,OFF-PA-0007,Aurelia A4 Copier Paper Pro,Office Supplies,Paper,189.65
+72,OFF-PA-0008,Urbano Notebook Elite,Office Supplies,Paper,645.84
+73,OFF-ST-0001,Kraftly Shelf Unit Classic,Office Supplies,Storage,969.25
+74,OFF-ST-0002,Vedic Shelf Unit Pro,Office Supplies,Storage,700.73
+75,OFF-ST-0003,Oakridge Desk Organizer Plus,Office Supplies,Storage,2741.47
+76,OFF-ST-0004,Urbano Desk Organizer Pro,Office Supplies,Storage,2166.24
+77,OFF-ST-0005,Trident Shelf Unit Plus,Office Supplies,Storage,556.25
+78,OFF-ST-0006,Kraftly Storage Box Lite,Office Supplies,Storage,488.85
+79,OFF-ST-0007,Pavo Desk Organizer Pro,Office Supplies,Storage,646.71
+80,OFF-ST-0008,Meridian Filing Cabinet Max,Office Supplies,Storage,1967.21
+81,OFF-SU-0001,Tessera Tape Dispenser Lite,Office Supplies,Supplies,680.11
+82,OFF-SU-0002,Kraftly Scissors Max,Office Supplies,Supplies,173.22
+83,OFF-SU-0003,Urbano Letter Opener Lite,Office Supplies,Supplies,1125.52
+84,OFF-SU-0004,Tessera Whiteboard Kit Elite,Office Supplies,Supplies,690.94
+85,OFF-SU-0005,Brightly Letter Opener One,Office Supplies,Supplies,289.51
+86,OFF-SU-0006,Urbano Whiteboard Kit One,Office Supplies,Supplies,1251.3
+87,TEC-AC-0001,Zenix Webcam Max,Technology,Accessories,604.25
+88,TEC-AC-0002,Meridian Keyboard Prime,Technology,Accessories,837.66
+89,TEC-AC-0003,Tessera Webcam Elite,Technology,Accessories,2295.33
+90,TEC-AC-0004,Brightly Wireless Mouse Plus,Technology,Accessories,1359.6
+91,TEC-AC-0005,Urbano Headset Neo,Technology,Accessories,1415.55
+92,TEC-AC-0006,Solis USB Hub Max,Technology,Accessories,1523.16
+93,TEC-AC-0007,Tessera Headset One,Technology,Accessories,846.02
+94,TEC-AC-0008,Meridian Webcam Pro,Technology,Accessories,585.87
+95,TEC-AC-0009,Pavo Wireless Mouse Lite,Technology,Accessories,2234.21
+96,TEC-CO-0001,Pavo Colour Copier One,Technology,Copiers,86645.89
+97,TEC-CO-0002,Vedic Digital Copier Prime,Technology,Copiers,168681.67
+98,TEC-CO-0003,Kraftly Digital Copier Max,Technology,Copiers,52507.51
+99,TEC-CO-0004,Tessera Multifunction Copier Max,Technology,Copiers,98395.29
+100,TEC-MA-0001,Meridian Fax Machine Lite,Technology,Machines,31896.36
+101,TEC-MA-0002,Brightly Laser Printer Lite,Technology,Machines,113593.29
+102,TEC-MA-0003,Zenix Label Printer Lite,Technology,Machines,22927.4
+103,TEC-MA-0004,Oakridge Laser Printer Lite,Technology,Machines,17515.93
+104,TEC-MA-0005,Kraftly Label Printer Classic,Technology,Machines,18737.57
+105,TEC-MA-0006,Meridian Label Printer One,Technology,Machines,69541.08
+106,TEC-PH-0001,Urbano Conference Phone Neo,Technology,Phones,11696.54
+107,TEC-PH-0002,Tessera Business Phone Lite,Technology,Phones,21006.87
+108,TEC-PH-0003,Vedic Business Phone Neo,Technology,Phones,37102.95
+109,TEC-PH-0004,Tessera Tablet Prime,Technology,Phones,16670.9
+110,TEC-PH-0005,Nexa Smartphone Classic,Technology,Phones,29607.55
+111,TEC-PH-0006,Oakridge Smartphone Elite,Technology,Phones,11163.39
+112,TEC-PH-0007,Aurelia Smartphone Classic,Technology,Phones,72278.23
+113,TEC-PH-0008,Oakridge Tablet Plus,Technology,Phones,67054.52
+114,TEC-PH-0009,Vedic Tablet Pro,Technology,Phones,48762.23

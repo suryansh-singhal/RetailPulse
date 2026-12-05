@@ -1,0 +1,45 @@
+# RetailPulse pipeline configuration.
+# Paths are relative to the project root. Database credentials are NOT stored
+# here - they are read from environment variables (see .env.example).
+
+paths:
+  raw_file: data/raw/retail_transactions_raw.csv
+  interim_dir: data/interim
+  processed_dir: data/processed
+  sample_dir: data/sample
+  visualizations_dir: visualizations
+  reports_dir: reports
+  docs_dir: docs
+  sql_dir: database
+  log_file: logs/retailpulse.log
+
+dataset:
+  seed: 42
+  start_date: "2022-01-01"
+  end_date: "2026-10-31"
+  n_customers: 2200
+  target_orders: 15000
+
+cleaning:
+  # Orders whose status is in this list are kept in the warehouse but are
+  # excluded from revenue analytics (vw_sales_completed).
+  valid_statuses: [Completed, Returned, Cancelled]
+  valid_payment_methods: [UPI, Credit Card, Debit Card, Net Banking, Cash on Delivery, Wallet]
+  # Rows with a quantity above this value are flagged as extreme outliers and
+  # rejected (data-entry errors), unless they fall inside the IQR fence.
+  max_plausible_quantity: 50
+  outlier_iqr_multiplier: 3.0
+  # Tolerance (INR) when comparing recomputed Sales/Profit with the source.
+  money_tolerance: 1.0
+  min_date: "2020-01-01"
+  max_date: "2026-12-31"
+
+forecasting:
+  horizon_months: 6
+  backtest_horizon: 6
+  min_train_months: 30
+  confidence_level: 0.80
+
+rfm:
+  # Quintile scoring (1-5). Segment rules live in src/analytics/rfm.py.
+  n_bins: 5

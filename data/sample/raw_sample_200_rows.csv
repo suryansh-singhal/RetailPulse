@@ -1,0 +1,201 @@
+Order ID,Order Date,Customer ID,Customer Name,Product ID,Product Name,Category,Subcategory,Quantity,Unit Price,Sales,Discount,Cost,Profit,Region,State,City,Payment Method,Order Status
+ORD-2023-001134,03-Jan-2023,CU-00362,Pooja Rao,OFF-SU-0002,Kraftly Scissors Max,Office Supplies,Supplies,2,159.93,319.86,0.00,188.55,131.31,West,Maharashtra,Mumbai,Wallet,Completed
+ORD-2024-005925,2024-11-15,CU-01402,Siddharth Gupta,OFF-BI-0004,Trident Clip Binder One,Office Supplies,Binders,3,348.42,1045.26,0.00,584.92,460.34,West,Rajasthan,Jodhpur,Net Banking,Completed
+ORD-2026-011690,2026-03-19,CU-00040,Isha Rao,OFF-PA-0007,Aurelia A4 Copier Paper Pro,Office Supplies,Paper,1,200.18,200.18,0.00,121.34,78.84,East,West Bengal,Howrah,UPI,Completed
+ORD-2024-005067,2024-09-02,CU-00539,Priya Mehta,OFF-PA-0002,Aurelia A4 Copier Paper Max,Office Supplies,Paper,8,235.48,1695.46,0.10,1147.30,548.16,north,Uttar Pradesh,Noida,Debit Card,Completed
+ORD-2025-008635,2025-08-21,CU-01974,Kabir Shah,OFF-BI-0007,Meridian Clip Binder Elite,Office Supplies,Binders,1,113.06,113.06,0.00,63.62,49.44,West,Rajasthan,Jodhpur,UPI,COMPLETED
+ORD-2022-000603,2022-09-20,CU-01326,Neha Kapoor,OFF-EN-0005,Pavo Window Envelope Elite,Office Supplies,Envelopes,2,73.11,87.73,0.40,74.67,13.06,West,Maharashtra,Nagpur,Cash on Delivery,Completed
+ORD-2025-009276,2025-10-08,CU-02022,Nikhil Rao,OFF-AR-0005,Vedic Marker Set Classic,Office Supplies,Art,8,580.46,3714.94,0.20,2658.02,1056.92,West,Maharashtra,Pune,UPI,Completed
+ORD-2026-013847,2026-08-28,CU-00932,Rohan Iyer,TEC-AC-0002,  Meridian Keyboard Prime  ,Technology,Accessories,6,892.69,4284.91,0.20,3420.76,864.15,West,Rajasthan,Jodhpur,Credit Card,Returned
+ORD-2024-005582,2024-10-20,CU-01954,Rohan Khan,OFF-BI-0002,Solis Presentation Binder Pro,Office Supplies,Binders,1,155.65,77.82,0.50,86.54,-8.72,South,Tamil Nadu,Chennai,Debit Card,Completed
+ORD-2025-006520,2025-01-07,CU-01852,Isha Bose,OFF-BI-0001,Zenix Lever Arch File Neo,Office Supplies,Binders,4,148.32,355.97,0.40,344.75,11.22,West,Maharashtra,Nagpur,Cash on Delivery,Completed
+ORD-2024-003767,2024-03-11,CU-01328,Rahul Shah,OFF-FA-0005,Tessera Push Pins Max,office supplies,Fasteners,1,65.54,79.02,0.05,33.65,28.61,East,West Bengal,Howrah,Cash on Delivery,Completed
+ORD-2025-007055,08/03/2025,CU-02104,Siddharth Shah,TEC-PH-0009,Vedic Tablet Pro,Technology,Phones,1,49774.80,44797.32,0.10,41042.51,3754.81,West,Rajasthan,Jodhpur,Debit Card,Completed
+ORD-2026-013491,2026-08-05,CU-00232,Karan Khan,OFF-EN-0005,Pavo Window Envelope Elite,Office Supplies,Envelopes,4,80.71,322.84,0.00,180.51,142.33,North,Punjab,Ludhiana,Cash on Delivery,Completed
+ORD-2025-008003,2025-06-20,CU-00325,Meera Rao,OFF-AP-0003,Solis Paper Shredder Prime,Office Supplies,Appliances,2,2231.07,4239.03,0.05,3142.21,1096.82,West,Maharashtra,Mumbai,Credit Card,COMPLETED
+ORD-2025-007397,2025-04-13,CU-00912,Aditya Singh,OFF-BI-0004,Trident Clip Binder One,Office Supplies,Binders,1,349.23,244.46,0.30,198.67,45.79,South,Karnataka,Bengaluru,UPI,Completed
+ORD-2026-013701,2026-08-19,CU-00232,Karan Khan,OFF-SU-0001,Tessera Tape Dispenser Lite,Office Supplies,Supplies,1,717.18,717.18,0.00,442.16,275.02,North,Punjab,Ludhiana,Credit Card,Completed
+ORD-2024-006173,04-Dec-2024,CU-01913,Riya Chopra,OFF-AP-0004,Trident Water Dispenser Lite,Office Supplies ,Appliances,1,2043.14,1634.51,0.20,1395.12,239.39,West,Maharashtra,Nagpur,UPI,COMPLETED
+ORD-2026-012683,2026-06-05,CU-00070,Aditya Rao,FUR-FU-0005,Trident Wall Clock One,Furniture,Furnishings,1,1664.82,1664.82,0.00,1035.49,629.33,West,Rajasthan,Jodhpur,Credit Card,Completed
+ORD-2025-008490,2025-08-09,CU-01413,Aditya Khan,TEC-CO-0002,Vedic Digital Copier Prime,Technology,Copiers,1,173385.82,156047.24,0.10,108125.63,47921.61,West,Maharashtra,Pune,UPI,Completed
+ORD-2026-014871,2026-10-26,CU-00483,Meera Pillai,OFF-SU-0005,Brightly Letter Opener One,office supplies,Supplies,1,310.07,217.05,0.30,189.31,27.74,West,Gujarat,Surat,Debit Card,Completed
+ORD-2023-003304,31/12/2023,CU-01466,Meera Reddy,OFF-PA-0007,Aurelia A4 Copier Paper Pro,Office Supplies,Paper,2,182.66,365.32,0.00,221.42,143.90,East,Bihar,Gaya,Wallet,Completed
+ORD-2025-010024,20-Nov-2025,CU-00248,Arjun Bose,OFF-SU-0005,  Brightly Letter Opener One  ,office supplies,Supplies,1,289.26,289.26,0.00,180.66,108.60,North,Uttar Pradesh,Noida,UPI,Completed
+ORD-2024-005629,25/10/2024,CU-00111,Pooja Sharma,OFF-ST-0001,Kraftly Shelf Unit Classic,Office Supplies,Storage,2,956.22,1912.44,0.00,1206.84,705.60,South,Karnataka,Bengaluru,Credit Card,COMPLETED
+ORD-2024-005241,2024-09-21,CU-01276,Tanvi Malhotra,OFF-LA-0003,Trident Label Roll Classic,Office Supplies,Labels,5,305.01,1067.53,0.30,775.28,292.25,East,West Bengal,,UPI,Completed
+ORD-2026-012403,2026-05-13,CU-01628,Vivaan Iyer,OFF-AR-0006,Meridian Colour Pencils Neo,Office Supplies,Art,3,186.12,558.36,0.00,319.88,238.48,North,Haryana,Gurugram,Net Banking,Completed
+ORD-2023-001162,2023-01-09,CU-00033,Arjun Kapoor,FUR-CH-0002,Solis Ergonomic Chair Pro,Furniture,Chairs,3,10050.59,24121.42,0.20,21951.32,2170.10,Central,Chhattisgarh,Bilaspur,Credit Card,Completed
+ORD-2025-008701,2025-08-28,CU-00313,Sneha Khan,OFF-PA-0006,Zenix Sticky Notes One,Office Supplies,Paper,6,528.29,3011.25,0.05,1927.47,1083.78,West,Rajasthan,Jodhpur,UPI,COMPLETED
+ORD-2026-011042,28-Jan-2026,CU-01705,Diya Verma,OFF-PA-0003,Brightly Notebook Neo,Office Supplies,Paper,2,395.49,553.69,0.30,490.76,62.93,West,Maharashtra,Pune,Debit Card,Completed
+ORD-2023-003048,2023-11-28,CU-02092,Rahul Sharma,OFF-FA-0002,Zenix Stapler Pins One,Office Supplies,Fasteners,3,41.75,75.15,0.40,64.40,10.75,North,Delhi,Dwarka,Net Banking,COMPLETED
+ORD-2026-011515,2026-03-08,CU-00570,Vikram Pillai,OFF-LA-0003,Trident Label Roll Classic,Office Supplies,Labels,1,302.72,272.45,0.10,162.33,110.12,West,Gujarat,Ahmedabad,Credit Card,Completed
+ORD-2025-010190,2025-11-29,CU-01802,Siddharth Banerjee,OFF-PA-0001,Vedic Sticky Notes Prime,Office Supplies,Paper,4,154.62,556.63,0.10,379.62,177.01,West,Maharashtra,Pune,Debit Card,Completed
+ORD-2025-007882,2025-06-06,CU-01381,Vikram Bose,OFF-AP-0002,Pavo Room Heater Pro,Office Supplies,Appliances,1,1748.28,₹1223.80,0.30,1210.00,13.80,North,Haryana,Gurugram,Cash on Delivery,Completed
+ORD-2023-002567,07/10/2023,cu-00470,Riya Verma,OFF-BI-0004,  Trident Clip Binder One  ,Office Supplies,Binders,5,323.17,1373.47,0.15,916.05,457.42,South,Tamil Nadu,Coimbatore,Wallet,Completed
+ORD-2025-010379,2025-12-11,CU-01697,Arjun Iyer,OFF-EN-0005,Pavo Window Envelope Elite,Office Supplies,Envelopes,1,79.21,71.29,0.10,44.12,27.17,North,Haryana,Gurugram,Net Banking,Completed
+ORD-2026-011623,15/03/2026,CU-00296,Pooja Joshi,OFF-AR-0003,Tessera Colour Pencils One,Office Supplies,Art,3,194.52,466.85,0.20,331.47,135.38,North,Delhi,New Delhi,Wallet,Completed
+ORD-2024-004506,21/06/2024,CU-00498,Kabir Patel,OFF-ST-0008,Meridian Filing Cabinet Max,office supplies,Storage,1,1925.23,1925.23,0.00,1208.87,716.36,Central,Chhattisgarh,Raipur,Credit Card,Completed
+ORD-2024-005484,14/10/2024,CU-00296,Pooja Joshi,OFF-SU-0006,Urbano Whiteboard Kit One,Office Supplies,Supplies,1,1263.24,1010.59,0.20,736.60,273.99,North,Delhi,New Delhi,UPI,Completed
+ORD-2026-011248,2026-02-14,CU-00944,Aarav Das,FUR-FU-0007,Urbano Photo Frame One,Furniture,Furnishings,1,1201.08,1201.08,0.00,759.80,441.28,North,Punjab,Amritsar,UPI,Completed
+ORD-2025-008135,2025-07-03,CU-02033,Ishaan Shah,OFF-ST-0005,Trident Shelf Unit Plus,Office Supplies,Storage,5,570.92,2854.60,0.00,1805.81,1048.79,East,Bihar,Gaya,Cash on Delivery,Completed
+ORD-2026-012276,03/05/2026,CU-01713,Vikram Malhotra,TEC-PH-0002,Tessera Business Phone Lite,Technology,Phones,1,21477.43,"15,034.20",0.30,18470.84,-3436.64,South,Karnataka,Mysuru,UPI,Completed
+ORD-2026-010851,2026-01-12,CU-01935,Neha Pillai,FUR-FU-0004,Brightly Desk Lamp Lite,Furniture,Furnishings,2,467.57,748.11,0.20,596.27,151.84,South,Tamil Nadu,Coimbatore,Cash on Delivery,Completed
+ORD-2022-000063,2022-02-26,CU-00579,Arjun Banerjee,OFF-EN-0003,Solis Padded Envelope Max,Office Supplies,Envelopes,4,165.31,528.99,0.20,333.16,195.83,East,Odisha,Bhubaneswar,Credit Card,Completed
+ORD-2025-010413,2025-12-13,CU-01966,Aarav Verma,OFF-AR-0006,Meridian Colour Pencils Neo,Office Supplies,Art,2,183.55,293.68,0.20,210.42,83.26,South,Kerala,Thiruvananthapuram,Wallet,Completed
+ORD-2025-007841,2025-06-01,CU-01310,Sneha Gupta,OFF-BI-0008,  Vedic Presentation Binder Prime  ,Office Supplies,Binders,1,137.17,123.45,0.10,77.06,46.39,north,Haryana,Faridabad,Credit Card,Completed
+ORD-2022-000540,31-Aug-2022,CU-00639,Pooja Kapoor,OFF-BI-0004,Trident Clip Binder One,Office Supplies,Binders,1,324.47,259.58,0.20,173.33,86.25,North,Delhi,Dwarka,Credit Card,Completed
+ORD-2026-013031,29/06/2026,CU-02075,Rohan Nair,OFF-ST-0006,Kraftly Storage Box Lite,Office Supplies,Storage,2,507.79,1015.58,0.00,660.49,355.09,North,Punjab,Amritsar,UPI,Completed
+ORD-2025-008202,2025-07-11,CU-01069,Kavya Gupta,OFF-BI-0005,Aurelia Lever Arch File Plus,Office Supplies,Binders,2,455.31,₹910.62,0.00,513.63,396.99,North,Uttar Pradesh,Lucknow,Credit Card,Completed
+ORD-2022-000111,2022-03-19,CU-00828,Siddharth Kapoor,OFF-PA-0008,Urbano Notebook Elite,Office Supplies,Paper,7,585.47,2049.14,0.50,2460.64,-411.50,Central,Chhattisgarh,Raipur,Net Banking,completed
+ORD-2026-013776,23/08/2026,CU-00340,Kabir Singh,OFF-BI-0003,Solis Lever Arch File Plus,Office Supplies,Binders,10,183.74,1561.79,0.15,1075.29,486.50,East,Bihar,Patna,Debit Card,Completed
+ORD-2025-007152,18-Mar-2025,CU-01233,Vivaan Das,OFF-AP-0004,Trident Water Dispenser Lite,Office Supplies,Appliances,3,2036.70,6110.10,0.00,4297.19,1812.91,North,Punjab,Amritsar,UPI,Returned
+ORD-2025-010098,23/11/2025,CU-01627,Ishaan Gupta,OFF-AR-0003,Tessera Colour Pencils One,Office Supplies,Art,6,187.65,1125.90,0.00,635.25,490.65,West,Rajasthan,Jodhpur,Debit Card,Completed
+ORD-2024-005316,2024-09-30,CU-01153,Sneha Shah,OFF-PA-0005,Zenix Legal Pad Neo,Office Supplies,Paper,4,645.14,1806.39,0.30,1579.10,227.29,Central,Chhattisgarh,Bilaspur,Debit Card,Completed
+ORD-2024-003422,18/01/2024,CU-00785,Siddharth Kapoor,OFF-ST-0003,Oakridge Desk Organizer Plus,Office Supplies,Storage,1,2605.49,1823.84,0.30,1680.77,143.07,West,Rajasthan,Jaipur,Debit Card,Completed
+ORD-2025-008728,2025-08-30,CU-01413,Aditya Khan,FUR-FU-0005,Trident Wall Clock One,Furniture,Furnishings,1,1617.15,970.29,0.40,997.45,-27.16,West,Maharashtra,Pune,UPI,Completed
+ORD-2025-008702,28/08/2025,CU-00528,Siddharth Das,OFF-ST-0001,Kraftly Shelf Unit Classic,Office Supplies,Storage,1,1004.76,803.81,0.20,631.82,171.99,North,Haryana,Faridabad,Credit Card,Completed
+ORD-2023-002729,2023-10-27,CU-01792,Aarav Das,OFF-AR-0005,Vedic Marker Set Classic,Office Supplies,Art,3,528.17,1584.51,0.00,902.17,682.34,South,Kerala,Thiruvananthapuram,Debit Card,Completed
+ORD-2026-013082,04/07/2026,CU-00101,Tanvi Nair,OFF-PA-0008,Urbano Notebook Elite,Office Supplies,Paper,4,673.81,2156.19,0.20,1704.47,451.72,Central,Madhya Pradesh,Bhopal,Credit Card,Returned
+ORD-2025-008877,10/09/2025,CU-02168,Pooja Sharma,FUR-FU-0006,  Brightly Photo Frame Classic  ,Furniture,Furnishings,2,1981.78,2378.14,0.40,2481.75,-103.61,West,Maharashtra,Pune,Net Banking,Completed
+ORD-2026-012478,19-May-2026,CU-00283,Vikram Nair,FUR-BO-0002,Vedic Wall Rack Elite,Furniture,Bookcases,1,5094.85,3056.91,0.40,4235.55,-1178.64,South,Kerala,Thiruvananthapuram,UPI,Completed
+ORD-2025-010539,2025-12-21,CU-01497,Tanvi Singh,OFF-AP-0001,Pavo Room Heater Plus,Office Supplies,Appliances,1,5223.48,4178.78,0.20,3436.03,742.75,North,Haryana,Gurugram,Net Banking,Completed
+ORD-2024-005183,2024-09-14,CU-00206,Priya Iyer,OFF-AP-0005,  Zenix Water Dispenser Elite  ,Office Supplies,Appliances,1,6357.18,3814.31,0.40,4390.40,-576.09,West,Gujarat,Ahmedabad,Debit Card,Completed
+ORD-2024-003429,2024-01-18,CU-01954,Rohan Khan,OFF-BI-0007,Meridian Clip Binder Elite,Office Supplies,Binders,10,108.51,1085.10,0.00,607.76,477.34,South,Tamil Nadu,Chennai,Credit Card,Completed
+ORD-2023-002957,19/11/2023,CU-01387,Nikhil Pillai,OFF-ST-0008,Meridian Filing Cabinet Max,Office Supplies,Storage,1,1931.49,2321.92,0.05,1181.02,653.90,North,Delhi,Dwarka,Debit Card,Completed
+ORD-2025-009624,29/10/2025,cu-01193,Pooja Patel,TEC-AC-0009,Pavo Wireless Mouse Lite,Technology,Accessories,1,2279.41,2279.41,0.00,1496.46,782.95,South,Tamil Nadu,Coimbatore,UPI,Completed
+ORD-2025-008421,2025-08-03,CU-02027,Kabir Reddy,OFF-BI-0004,Trident Clip Binder One,Office Supplies,Binders,3,340.67,817.61,0.20,588.03,229.58,north,Punjab,Amritsar,CASH ON DELIVERY,Completed
+ORD-2024-005410,08/10/2024,CU-01304,Tanvi Banerjee,OFF-PA-0003,Brightly Notebook Neo,Office Supplies,Paper,5,370.82,1575.98,0.15,1158.64,417.34,North,Haryana,Gurugram,Credit Card,Completed
+ORD-2023-001139,2023-01-04,CU-00727,Nikhil Iyer,OFF-PA-0008,Urbano Notebook Elite,Office Supplies,Paper,1,618.17,556.35,0.10,364.52,191.83,Central,Chhattisgarh,Bilaspur,Debit Card,Completed
+ORD-2025-010498,18/12/2025,cu-01677,Aarav Reddy,OFF-AR-0005,Vedic Marker Set Classic,Office Supplies,Art,8,576.35,3919.18,0.15,2708.37,1210.81,North,Punjab,Ludhiana,UPI,Completed
+ORD-2024-006427,2024-12-28,CU-02137,Rohan Singh,FUR-BO-0004,  Oakridge Library Shelf One  ,Furniture,Bookcases,1,5340.63,3204.38,0.40,4635.74,-1431.36,North,Haryana,Faridabad,Cash on Delivery,Completed
+ORD-2025-008668,2025-08-24,CU-01723,Kavya Malhotra,OFF-FA-0004,Brightly Stapler Pins Lite,Office Supplies,Fasteners,2,218.17,414.52,0.05,220.76,193.76,West,Gujarat,Surat,UPI,Completed
+ORD-2023-002404,2023-09-13,CU-00555,Diya Sharma,OFF-BI-0006,Meridian Lever Arch File Pro,office supplies,Binders,3,131.02,275.14,0.30,212.43,62.71,East,Odisha,Bhubaneswar,upi,Completed
+ORD-2024-003748,09/03/2024,CU-00531,Rahul Pillai,OFF-BI-0008,Vedic Presentation Binder Prime,Office Supplies,Binders,4,133.16,532.64,0.00,291.07,241.57,South,Kerala,Kochi,UPI,Completed
+ORD-2023-002268,2023-08-20,CU-00253,Riya Verma,OFF-SU-0002,Kraftly Scissors Max,Office Supplies,Supplies,1,166.81,141.79,0.15,96.40,45.39,east,Bihar,Patna,UPI,Completed
+ORD-2026-013785,2026-08-23,CU-01042,Diya Sharma,OFF-PA-0008,Urbano Notebook Elite,Office Supplies,Paper,3,678.78,1425.44,0.30,1265.57,159.87,South,Karnataka,Bengaluru,Cash on Delivery,Completed
+ORD-2024-006128,30/11/2024,CU-00404,Ananya Iyer,OFF-BI-0002,Solis Presentation Binder Pro,Office Supplies,Binders,7,155.01,1085.07,0.00,602.42,482.65,South,Karnataka,Bengaluru,Debit Card,COMPLETED
+ORD-2025-010575,24/12/2025,CU-00895,Meera Kapoor,OFF-ST-0005,Trident Shelf Unit Plus,Office Supplies,Storage,4,572.22,2288.88,0.00,1468.07,820.81,North,Uttar Pradesh,Lucknow,Credit Card,Completed
+ORD-2025-007039,2025-03-07,CU-00884,Ishaan Bose,OFF-BI-0004,Trident Clip Binder One,Office Supplies,Binders,1,336.67,269.34,0.20,193.21,76.13,South,Tamil Nadu,Chennai,UPI,Completed
+ORD-2024-005592,21-Oct-2024,CU-01935,Neha Pillai,OFF-EN-0004,Pavo Padded Envelope Plus,Office Supplies,Envelopes,4,278.05,1112.20,0.00,617.92,494.28,South,Tamil Nadu,Coimbatore,Debit Card,Completed
+ORD-2024-006442,2024-12-30,CU-01825,Ishaan Shah,OFF-SU-0001,Tessera Tape Dispenser Lite,Office Supplies,Supplies,4,676.76,2300.98,0.15,1639.78,661.20,South,Telangana,Warangal,Credit Card,Completed
+ORD-2026-012623,2026-05-30,CU-01935,Neha Pillai,TEC-AC-0009,Pavo Wireless Mouse Lite,Technology,Accessories,2,2261.94,3619.10,0.20,2954.15,664.95,South,,Coimbatore,Credit Card,Returned
+ORD-2022-001029,2022-12-11,CU-00715,Aditya Shah,OFF-PA-0003,Brightly Notebook Neo,Office Supplies,Paper,4,352.71,1410.84,0.00,863.03,547.81,South,Kerala,Kochi,UPI,Completed
+ORD-2023-001300,12/02/2023,cu-01304,Tanvi Banerjee,OFF-BI-0007,Meridian Clip Binder Elite,Office Supplies,Binders,1,102.34,97.22,0.05,58.14,39.08,North,Haryana,Gurugram,Debit Card,Completed
+ORD-2023-002238,2023-08-14,CU-01191,Isha Das,FUR-FU-0007,Urbano Photo Frame One,Furniture,Furnishings,2,1147.50,1950.75,0.15,1395.42,555.33,Central,Madhya Pradesh,Indore,,Completed
+ORD-2023-001591,2023-04-14,CU-00278,Meera Patel,OFF-LA-0003,Trident Label Roll Classic,Office Supplies,Labels,1,287.29,229.83,0.20,140.90,88.93,West,Maharashtra,Mumbai,Net Banking,Completed
+ORD-2023-003209,2023-12-19,CU-00812,Vivaan Gupta,TEC-PH-0008,Oakridge Tablet Plus,Technology,Phones,1,63013.85,56712.46,0.10,53019.73,3692.73,East,Odisha,Cuttack,Net Banking,Completed
+ORD-2026-011341,21/02/2026,CU-02151,Arjun Singh,OFF-PA-0004,Urbano Notebook Neo,Office Supplies,Paper,1,145.31,116.25,0.20,90.06,26.19,West,Gujarat,Ahmedabad,Debit Card,COMPLETED
+ORD-2025-009853,2025-11-10,CU-00847,Pooja Iyer,OFF-BI-0008,  Vedic Presentation Binder Prime  ,Office Supplies,Binders,4,137.65,523.07,0.05,316.81,206.26,West,Maharashtra,Mumbai,UPI,Canceled
+ORD-2025-007403,2025-04-14,CU-00480,Isha Banerjee,TEC-AC-0007,Tessera Headset One,Technology,Accessories,3,836.30,2007.12,0.20,1609.66,397.46,North,Haryana,Gurugram,Debit Card,Completed
+ORD-2024-005468,2024-10-13,CU-00249,Kabir Shah,OFF-BI-0005,Aurelia Lever Arch File Plus,Office Supplies,Binders,5,430.09,2150.45,0.00,1253.92,896.53,North,Uttar Pradesh,Noida,UPI,Completed
+ORD-2023-002304,27-Aug-2023,CU-00963,Pooja Chopra,TEC-PH-0007,Aurelia Smartphone Classic,Technology,Phones,2,68222.69,81867.23,0.40,112560.36,"-30,693.13",Central,Madhya Pradesh,Indore,Credit Card,Completed
+ORD-2022-000841,11/11/2022,CU-00304,Riya Kapoor,OFF-FA-0001,Nexa Push Pins Neo,Office Supplies,Fasteners,1,50.52,50.52,0.00,25.69,24.83,Central,Madhya Pradesh,Indore,Credit Card,Completed
+ORD-2026-014791,2026-10-22,CU-01200,Meera Banerjee,OFF-AR-0003,Tessera Colour Pencils One,Office Supplies,Art,1,195.13,195.13,0.00,112.23,82.90,Central,Madhya Pradesh,Indore,Debit Card,Completed
+ORD-2026-012846,2026-06-17,CU-00483,Meera Pillai,OFF-ST-0006,Kraftly Storage Box Lite,Office Supplies,Storage,2,506.55,861.14,0.15,655.35,205.79,West,Gujarat,Surat,Wallet,Completed
+ORD-2026-010924,19/01/2026,CU-00324,Anjali Iyer,OFF-AR-0001,Tessera Colour Pencils Plus,Office Supplies,Art,5,240.07,1140.33,0.05,694.26,446.07,West,Maharashtra,Mumbai,Cash on Delivery,Completed
+ORD-2024-004630,08/07/2024,CU-01158,Rohan Banerjee,OFF-LA-0001,Brightly Address Labels Max,Office Supplies,Labels,3,127.37,343.90,0.10,200.01,143.89,North,Delhi,New Delhi,UPI,Completed
+ORD-2025-010581,24/12/2025,CU-01515,Arjun Banerjee,FUR-CH-0008,Nexa Mesh Office Chair Classic,Furniture,Chairs,1,14297.08,14297.08,0.00,10823.59,3473.49,West,Rajasthan,Jaipur,UPI,Cancelled
+ORD-2024-005759,04/11/2024,CU-00174,Tanvi Bose,FUR-FU-0004,Brightly Desk Lamp Lite,Furniture,Furnishings,2,456.04,729.66,0.20,562.54,167.12,West,Maharashtra,Mumbai,Debit Card,Completed
+ORD-2026-013832,2026-08-27,CU-00999,Kavya Chopra,OFF-BI-0007,Meridian Clip Binder Elite, Office Supplies ,Binders,5,118.34,562.12,0.05,342.73,219.39,Central,Chhattisgarh,Raipur,Credit Card,Completed
+ORD-2026-014286,2026-09-26,CU-00568,Sneha Shah,OFF-BI-0003,Solis Lever Arch File Plus,Office Supplies,Binders,1,185.70,148.56,0.20,109.82,38.74,North,Punjab,Amritsar,Net Banking,Completed
+ORD-2023-001636,2023-04-24,CU-00153,Kavya Banerjee,FUR-TA-0001,Oakridge Conference Table Pro,Furniture,Tables,1,19443.32,19447.54,0.20,16254.15,-699.49,West,Rajasthan,Jaipur,Cash on Delivery,Completed
+ORD-2025-009766,2025-11-06,CU-00670,Aarav Kapoor,OFF-SU-0001,Tessera Tape Dispenser Lite,Office Supplies,Supplies,2,689.97,827.96,0.40,836.50,-8.54,West,Maharashtra,Mumbai,Cash on Delivery,Completed
+ORD-2025-009442,2025-10-18,CU-02154,Vikram Das,OFF-FA-0002,  Zenix Stapler Pins One  ,Office Supplies,Fasteners,8,46.12,350.51,0.05,187.00,163.51,Central,Madhya Pradesh,Indore,Debit Card,Completed
+ORD-2026-012570,2026-05-26,CU-00034,Sneha Kapoor,OFF-PA-0002,Aurelia A4 Copier Paper Max,Office Supplies,Paper,1,240.34,168.24,0.30,151.19,17.05,East,West Bengal,Kolkata,Debit Card,completed
+ORD-2025-008741,31/08/2025,CU-00564,Sneha Rao,OFF-ST-0007,  Pavo Desk Organizer Pro  ,Office Supplies,Storage,1,644.77,612.53,0.05,417.05,195.48,North,Delhi,New Delhi,Credit Card,Completed
+ORD-2025-009514,2025-10-23,CU-00529,Priya Joshi,OFF-SU-0005,Brightly Letter Opener One,Office Supplies,Supplies,5,291.65,1312.42,0.10,900.83,411.59,East,West Bengal,Howrah,Credit Card,Completed
+ORD-2025-008896,2025-09-12,CU-00753,Sneha Sharma,OFF-PA-0005,Zenix Legal Pad Neo,Office Supplies,Paper,1,653.42,457.39,0.30,416.47,40.92,North,Uttar Pradesh,Kanpur,Debit Card,COMPLETED
+ORD-2025-009688,02/11/2025,CU-01766,Riya Malhotra,OFF-PA-0008,Urbano Notebook Elite,office supplies,Paper,5,669.20,2676.80,0.20,2048.49,628.31,South,Karnataka,Bengaluru,Debit Card,Completed
+ORD-2023-002425,2023-09-17,CU-00221,Siddharth Rao,OFF-EN-0003,Solis Padded Envelope Max,Office Supplies,Envelopes,1,170.47,119.33,0.30,90.39,28.94,East,Bihar,Patna,cash on delivery,Completed
+ORD-2025-007827,2025-05-31,CU-00341,Rahul Mehta,TEC-PH-0009,Vedic Tablet Pro,Technology,Phones,2,48135.65,81830.60,0.15,81331.91,498.69,North,Uttar Pradesh,Lucknow,Credit Card,Completed
+ORD-2023-003238,2023-12-23,CU-01917,Rahul Joshi,FUR-FU-0006,Brightly Photo Frame Classic,Furniture,Furnishings,2,1864.39,2983.02,0.20,2295.73,687.29,North,Delhi,Dwarka,Cash on Delivery,Completed
+ORD-2022-000231,15-May-2022,CU-00865,Karan Rao,OFF-BI-0005,Aurelia Lever Arch File Plus,Office Supplies,Binders,3,401.42,722.56,0.40,661.37,61.19,East,West Bengal,Howrah,UPI,Completed
+ORD-2026-012472,2026-05-18,CU-01830,Rohan Gupta,FUR-BO-0006,Zenix Wall Rack Lite,Furniture,Bookcases,1,10410.11,8848.59,0.15,9012.63,-164.04,North,Haryana,Gurugram,Wallet,Cancelled
+ORD-2025-009022,2025-09-20,CU-02112,Vivaan Pillai,OFF-BI-0002,Solis Presentation Binder Pro,Office Supplies,Binders,1,163.23,163.23,0.00,90.91,72.32,North,Delhi,Dwarka,UPI,Completed
+ORD-2025-010633,27/12/2025,cu-01712,Aarav Sharma,OFF-EN-0001,Aurelia Document Envelope Neo,Office Supplies,Envelopes,4,453.07,1812.28,0.00,949.59,862.69,East,Bihar,Gaya,UPI,Completed
+ORD-2026-010696,2026-01-01,CU-01723,Kavya Malhotra,OFF-AP-0002,Pavo Room Heater Pro,Office Supplies,Appliances,3,-1772.95,5318.85,0.00,3639.88,1678.97,West,Gujarat,Surat,Debit Card,completed
+ORD-2026-011497,2026-03-06,CU-01492,Meera Mehta,TEC-PH-0003,Vedic Business Phone Neo,Technology,Phones,1,39229.01,23537.41,0.40,32059.54,-8522.13,South,Karnataka,Mysuru,Credit Card,Cancelled
+ORD-2026-011963,2026-04-08,CU-00642,Siddharth Joshi,OFF-SU-0002,Kraftly Scissors Max,Office Supplies,Supplies,1,180.72,153.61,0.15,106.73,46.88,West,Maharashtra,Pune,UPI,Completed
+ORD-2025-009614,2025-10-28,CU-01868,Sneha Nair,OFF-FA-0005,Tessera Push Pins Max,Office Supplies,Fasteners,1,66.79,60.11,0.10,36.13,23.98,West,Maharashtra,Pune,UPI,Completed
+ORD-2026-014375,01/10/2026,CU-01213,Isha Chopra,TEC-PH-0009,Vedic Tablet Pro,Technology,Phones,2,51414.44,87404.55,0.15,85715.75,1688.80,West,Maharashtra,Mumbai,UPI,Completed
+ORD-2026-010916,2026-01-18,CU-01157,Aarav Bose,OFF-BI-0005,Aurelia Lever Arch File Plus,Office Supplies,Binders,2,472.52,897.79,0.05,533.23,364.56,North,Punjab,Amritsar,Debit Card,Completed
+ORD-2026-011958,2026-04-07,CU-02060,Kabir Khan,OFF-PA-0001,Vedic Sticky Notes Prime,Office Supplies,Paper,1,159.79,159.79,0.00,98.49,61.30,East,West Bengal,Howrah,Net Banking,COMPLETED
+ORD-2026-010939,2026-01-20,CU-00158,Karan Bose,OFF-BI-0001,  Zenix Lever Arch File Neo  ,Office Supplies,Binders,2,154.47,278.05,0.10,177.62,100.43,South,Kerala,Kochi,Credit Card,Completed
+ORD-2023-002011,03/07/2023,CU-00933,Neha Gupta,OFF-PA-0008,Urbano Notebook Elite,Office Supplies,Paper,3,626.54,1879.62,0.00,1107.59,772.03,North,Delhi,New Delhi,UPI,Completed
+ORD-2025-008795,2025-09-04,CU-01868,Sneha Nair,FUR-BO-0002,Vedic Wall Rack Elite,furniture,Bookcases,-1,4933.38,13320.13,0.10,12298.30,1021.83,West,Maharashtra,Pune,UPI,Completed
+ORD-2025-008185,09-Jul-2025,CU-01298,Vikram Nair,OFF-LA-0002,  Meridian Barcode Labels Max  ,Office Supplies,Labels,1,230.01,184.01,0.20,118.93,65.08,West,Maharashtra,Pune,Credit Card,Completed
+ORD-2026-013577,2026-08-11,CU-00089,Kabir Malhotra,OFF-AR-0006,Meridian Colour Pencils Neo,Office Supplies,Art,1,187.65,178.27,0.05,107.76,70.51,North,Haryana,Gurugram,Credit Card,Completed
+ORD-2025-007357,07/04/2025,CU-02023,Rohan Shah,OFF-BI-0008,Vedic Presentation Binder Prime,Office Supplies,Binders,6,136.68,779.08,0.05,451.28,327.80,East,Bihar,Patna,Debit Card,Completed
+ORD-2026-012915,21/06/2026,CU-02195,Rahul Iyer,OFF-SU-0006,Urbano Whiteboard Kit One,Office Supplies,Supplies,1,1292.89,1163.60,0.10,789.17,374.43,North,Punjab,Amritsar,UPI,Completed
+ORD-2025-008903,12/09/2025,CU-01507,,OFF-PA-0001,Vedic Sticky Notes Prime,Office Supplies,Paper,2,151.21,302.42,0.00,187.19,115.23,West,Maharashtra,Nagpur,Credit Card,Completed
+ORD-2022-000494,2022-08-16,CU-00153,Kavya Banerjee,OFF-FA-0004,Brightly Stapler Pins Lite,Office Supplies,Fasteners,2,196.37,392.74,0.00,197.83,194.91,West,Rajasthan,Jaipur,Credit Card,Completed
+ORD-2025-007891,07/06/2025,cu-01167,Diya Pillai,OFF-SU-0002,Kraftly Scissors Max,Office Supplies,Supplies,3,172.11,516.33,0.00,314.81,201.52,Central,Madhya Pradesh,Indore,UPI,Completed
+ORD-2024-006000,2024-11-20,CU-01394,Ananya Chopra,TEC-MA-0001,Meridian Fax Machine Lite,Technology,Machines,1,31087.24,24869.79,0.20,25766.90,-897.11,West,Gujarat,Ahmedabad,UPI,Completed
+ORD-2025-008305,23/07/2025,CU-00519,Sneha Das,FUR-CH-0001,Trident Mesh Office Chair Plus,Furniture,Chairs,1,13331.34,11331.64,0.15,9515.04,1816.60,North,Delhi,New Delhi,UPI,Cancelled
+ORD-2024-005274,2024-09-24,CU-02116,Ishaan Kapoor,OFF-ST-0005,Trident Shelf Unit Plus,Office Supplies,Storage,2,552.34,938.98,0.15,705.57,233.41,West,Rajasthan,Jodhpur,Net Banking,Completed
+ORD-2025-007675,2025-05-14,CU-00529,Priya Joshi,TEC-AC-0008,Meridian Webcam Pro,Technology,Accessories,4,586.70,1408.08,0.40,1533.91,-125.83,East,West Bengal,Howrah,Debit Card,Completed
+ORD-2026-011733,22-Mar-2026,CU-00692,Sneha Das,OFF-SU-0003,Urbano Letter Opener Lite,Office Supplies,Supplies,2,1151.88,2303.76,0.00,1426.20,877.56,South,Tamil Nadu,Coimbatore,Wallet,Completed
+ORD-2025-010608,2025-12-26,CU-00464,Ishaan Bose,OFF-PA-0004,Urbano Notebook Neo,Office Supplies,Paper,1,140.17,133.16,0.05,88.90,44.26,North,Punjab,Amritsar,Credit Card,Completed
+ORD-2022-000721,2022-10-19,CU-01216,Kavya Sharma,OFF-PA-0008,Urbano Notebook Elite,office supplies,Paper,2,607.14,1214.28,0.00,707.42,506.86,South,Karnataka,Bengaluru,Debit Card,Cancelled
+ORD-2025-009069,2025-09-24,CU-01986,Aarav Pillai,OFF-PA-0003,Brightly Notebook Neo,Office Supplies,Paper,1,392.44,372.82,0.05,237.93,134.89,West,Maharashtra,Mumbai,Net Banking,Completed
+ORD-2024-005641,2024-10-26,CU-00560,Kabir Nair,FUR-FU-0002,Meridian Wall Clock Elite,Furniture,Furnishings,1,1539.08,1308.22,0.15,927.71,380.51,south,Kerala,Kochi,Credit Card,Completed
+ORD-2026-011638,2026-03-16,CU-00125,Siddharth Chopra,OFF-LA-0001,Brightly Address Labels Max,Office Supplies,Labels,3,141.20,402.42,0.05,220.15,182.27,West,Rajasthan,Jodhpur,UPI,Completed
+ORD-2026-011520,2026-03-08,CU-01209,Tanvi Singh,OFF-BI-0008,  Vedic Presentation Binder Prime  ,Office Supplies,Binders,2,135.50,271.00,0.00,158.46,112.54,West,Rajasthan,Jodhpur,Debit Card,Completed
+ORD-2026-014687,17/10/2026,CU-00344,Meera Das,TEC-PH-0001,Urbano Conference Phone Neo,Technology,Phones,2,₹12300.84,12300.84,0.50,20253.42,-7952.58,Central,Chhattisgarh,Raipur,UPI,Completed
+ORD-2025-007742,21/05/2025,CU-01784,Ishaan Gupta,OFF-AR-0003,Tessera Colour Pencils One,Office Supplies,Art,5,183.11,732.44,0.20,536.89,195.55,East,Bihar,Gaya,Debit Card,Completed
+ORD-2023-001165,2023-01-09,cu-01048,Siddharth Reddy,FUR-FU-0005,Trident Wall Clock One,Furniture,Furnishings,1,1470.11,1249.59,0.15,868.35,381.24,Central,Madhya Pradesh,Indore,Debit Card,Completed
+ORD-2025-010539,2025-12-21,CU-01497,Tanvi Singh,OFF-PA-0006,Zenix Sticky Notes One,Office Supplies,Paper,4,540.99,2163.96,0.00,1295.31,868.65,North,Haryana,Gurugram,Net Banking,Completed
+ORD-2026-011611,14/03/2026,CU-00728,Nikhil Patel,OFF-AR-0006,Meridian Colour Pencils Neo,Office Supplies,Art,7,188.95,1322.65,0.00,750.39,572.26,South,Telangana,Warangal,UPI,Completed
+ORD-2026-013280,2026-07-20,CU-01723,Kavya Malhotra,OFF-FA-0003,Oakridge Stapler Pins Plus,Office Supplies,Fasteners,1,46.62,46.62,0.00,24.83,21.79,West,Gujarat,Surat,UPI,Completed
+ORD-2026-011034,2026-01-28,CU-00377,Pooja Rao,OFF-ST-0007,Pavo Desk Organizer Pro,Office Supplies,Storage,6,651.01,3124.85,0.20,2580.30,544.55,North,Uttar Pradesh,Noida,Credit Card,Completed
+ORD-2024-005807,07-Nov-2024,CU-01369,Aarav Rao,TEC-MA-0002,Brightly Laser Printer Lite,Technology,Machines,1,109568.93,76698.25,0.30,91674.06,-14975.81,South,Telangana,Hyderabad,Credit Card,Completed
+ORD-2026-013945,04/09/2026,CU-01240,Ananya Pillai,OFF-ST-0006,Kraftly Storage Box Lite,Office Supplies,Storage,2,518.00,1036.00,0.00,668.56,367.44,South,Kerala,Thiruvananthapuram,UPI,Completed
+ORD-2023-002461,2023-09-22,CU-01167,Diya Pillai,OFF-BI-0008,Vedic Presentation Binder Prime,Office Supplies,Binders,10,130.90,1309.00,0.00,700.30,608.70,Central,Madhya Pradesh,Indore,UPI,Completed
+ORD-2023-002627,2023-10-14,CU-00978,Riya Nair,OFF-BI-0006,Meridian Lever Arch File Pro,Office Supplies,Binders,2,126.13,201.81,0.20,145.46,56.35,West,Maharashtra,Nagpur,upi,Completed
+ORD-2025-008717,29-Aug-2025,CU-01736,Siddharth Joshi,OFF-FA-0005,Tessera Push Pins Max,Office Supplies,Fasteners,1,67.05,33.52,0.50,34.75,-1.23,North,Delhi,Dwarka,Cash on Delivery,Completed
+ORD-2026-014170,2026-09-19,CU-00177,Neha Chopra,OFF-PA-0007,Aurelia A4 Copier Paper Pro,Office Supplies,Paper,2,205.37,349.13,0.15,246.85,102.28,South,Tamil Nadu,Coimbatore,credit card,Completed
+ORD-2026-014601,2026-10-12,CU-01821,Arjun Sharma,OFF-EN-0002,Meridian Window Envelope Max,Office Supplies,Envelopes,1,299.08,179.45,0.40,163.63,15.82,Central,Chhattisgarh,Raipur,UPI,Completed
+ORD-2023-001345,2023-02-20,CU-01161,Meera Banerjee,OFF-PA-0006,Zenix Sticky Notes One,Office Supplies,Paper,1,488.98,488.98,0.00,284.83,204.15,South,Tamil Nadu,Chennai,Debit Card,Completed
+ORD-2024-003321,2024-01-03,CU-00346,Siddharth Shah,FUR-CH-0002,Solis Ergonomic Chair Pro,Furniture,Chairs,1,10676.17,10142.36,0.05,7705.54,2436.82,North,Uttar Pradesh,Noida,Debit Card,Completed
+ORD-2024-003819,2024-03-18,CU-00360,Ananya Malhotra,OFF-BI-0005,Aurelia Lever Arch File Plus,Office Supplies,Binders,4,432.91,1038.98,0.40,963.65,75.33,North,Haryana,Faridabad,Credit Card,Completed
+ORD-2025-008348,26-Jul-2025,CU-01431,Priya Joshi,OFF-ST-0008,Meridian Filing Cabinet Max,Office Supplies,Storage,1,1935.67,1935.67,0.00,1254.79,680.88,West,Gujarat,Surat,Cash on Delivery,Completed
+ORD-2022-000030,31/01/2022,CU-00812,Vivaan Gupta,FUR-TA-0006,Pavo Work Desk Prime,furniture,Tables,1,8611.27,7750.14,0.10,7204.36,545.78,East,Odisha,Cuttack,Credit Card,Returned
+ORD-2025-010015,19/11/2025,CU-01298,Vikram Nair,TEC-AC-0006,Solis USB Hub Max,Technology,Accessories,1,1564.02,1485.82,0.05,1023.51,462.31,West,Maharashtra,Pune,upi,COMPLETED
+ORD-2026-011281,2026-02-17,CU-01002,Isha Banerjee,OFF-LA-0005,Vedic Label Roll Max,Office Supplies,Labels,1,62.14,62.14,0.00,33.34,28.80,South,Telangana,Warangal,UPI,Completed
+ORD-2026-012970,2026-06-25,CU-01208,Ananya Pillai,FUR-FU-0001,Meridian Desk Lamp One,Furniture,Furnishings,2,549.66,989.39,0.10,707.72,281.67,South,Telangana,Hyderabad,Cash on Delivery,Completed
+ORD-2024-003374,2024-01-12,CU-00445,Arjun Banerjee,OFF-FA-0001,Nexa Push Pins Neo,OFFICE SUPPLIES,Fasteners,2,53.22,53.22,0.50,54.55,-1.33,North,Haryana,Faridabad,UPI,Completed
+ORD-2022-000513,2022-08-23,CU-00885,Karan Gupta,TEC-PH-0006,Oakridge Smartphone Elite,Technology,Phones,1,10265.89,10265.89,0.00,8125.35,2140.54,West,Rajasthan,Jodhpur,UPI,Returned
+ORD-2024-004334,2024-05-28,CU-00470,Riya Verma,OFF-PA-0004,Urbano Notebook Neo,Office Supplies,Paper,4,137.55,495.18,0.10,331.92,163.26,South,Tamil Nadu,Coimbatore,Credit Card,completed
+ORD-2025-006583,13-Jan-2025,CU-01466,Meera Reddy,OFF-LA-0005,Vedic Label Roll Max,Office Supplies ,Labels,8,62.12,472.11,0.05,251.21,220.90,East,Bihar,Gaya,UPI,Completed
+ORD-2025-010429,15/12/2025,CU-00070,Aditya Rao,OFF-PA-0003,Brightly Notebook Neo,Office Supplies,Paper,1,391.54,313.23,0.20,245.37,67.86,West,Rajasthan,Jodhpur,UPI,Completed
+ORD-2026-013742,2026-08-20,cu-02158,Ananya Nair,FUR-FU-0004,Brightly Desk Lamp Lite,Furniture,Furnishings,2,488.95,977.90,0.00,608.36,369.54,South,Karnataka,Bengaluru,UPI,Completed
+ORD-2024-003539,04/02/2024,CU-01850,Kabir Rao,OFF-SU-0002,Kraftly Scissors Max,Office Supplies,Supplies,8,162.57,1235.53,0.05,792.69,442.84,South,Karnataka,Bengaluru,Cash on Delivery,Completed
+ORD-2026-013282,20/07/2026,CU-02091,Diya Patel,OFF-PA-0005,Zenix Legal Pad Neo,Office Supplies,Paper,1,687.54,687.54,0.00,436.26,251.28,West,Rajasthan,Jodhpur,UPI,Completed
+ORD-2024-006364,2024-12-23,CU-00325,Meera Rao,OFF-PA-0003,Brightly Notebook Neo,Office Supplies,Paper,1,374.39,374.39,0.00,230.12,144.27,West,Maharashtra,Mumbai,Credit Card,Completed
+ORD-2025-009357,13/10/2025,cu-01162,Tanvi Shah,OFF-ST-0002,Vedic Shelf Unit Pro, Office Supplies ,Storage,6,720.16,3024.67,0.30,2760.87,263.80,West,Gujarat,Ahmedabad,Cash on Delivery,Completed
+ORD-2025-009465,20/10/2025,CU-00438,Riya Shah,OFF-AR-0006,Meridian Colour Pencils Neo,Office Supplies,Art,2,186.65,373.30,0.00,206.99,166.31,North,Haryana,Faridabad,UPI,Completed
+ORD-2025-007314,2025-04-02,CU-00601,Pooja Chopra,OFF-ST-0002,Vedic Shelf Unit Pro,Office Supplies,Storage,3,694.04,1978.01,0.05,1329.83,648.18,North,Delhi,New Delhi,Debit Card,Completed
+ORD-2026-013549,08/08/2026,CU-00699,Aditya Singh,FUR-CH-0008,Nexa Mesh Office Chair Classic,Furniture,Chairs,2,15193.61,25829.14,0.15,22274.30,3554.84,central,Madhya Pradesh,Indore,Net Banking,Completed
+ORD-2025-006828,2025-02-09,CU-02124,Riya Mehta,OFF-LA-0005,Vedic Label Roll Max,Office Supplies,Labels,1,61.49,72.15,0.00,31.80,29.69,West,Rajasthan,Jaipur,UPI,Completed
+ORD-2026-014755,2026-10-20,CU-00927,Aarav Pillai,FUR-FU-0004,Brightly Desk Lamp Lite,Furniture,Furnishings,6,475.08,1995.34,0.30,1826.93,168.41,South,Telangana,Warangal,Cash on Delivery,Completed
+ORD-2022-000896,18/11/2022,CU-01443,Pooja Sharma,OFF-PA-0008,Urbano Notebook Elite,Office Supplies,Paper,3,615.43,1875.20,0.20,1093.84,383.19,South,Karnataka,Bengaluru,UPI,Completed
+ORD-2026-013844,28-Aug-2026,CU-00348,Vikram Chopra,OFF-BI-0003,Solis Lever Arch File Plus,Office Supplies,Binders,6,184.65,553.95,0.50,639.23,-85.28,North,Punjab,Amritsar,CashonDelivery,Completed
+ORD-2024-004624,2024-07-07,CU-02068,Vikram Gupta,OFF-ST-0001,Kraftly Shelf Unit Classic,Office Supplies,Storage,4,934.93,3365.75,0.10,2428.61,937.14,South,Telangana,Hyderabad,Credit Card,Completed
+ORD-2025-006620,2025-01-17,CU-00975,Ishaan Malhotra,OFF-AP-0006,Pavo Air Purifier Classic,Office Supplies,Appliances,2,8144.32,16288.64,0.00,11290.90,4997.74,South,Tamil Nadu,Chennai,Credit Card,Completed
+ORD-2023-001831,31-May-2023,CU-02131,Diya Khan,OFF-AR-0005,Vedic Marker Set Classic,Office Supplies,Art,1,529.80,529.80,0.00,300.88,228.92,South,Karnataka,Bengaluru,Debit Card,COMPLETED
+ORD-2026-014907,2026-10-27,CU-02051,Vivaan Sharma,OFF-PA-0001,Vedic Sticky Notes Prime,Office Supplies,Paper,2,160.32,304.61,0.05,202.49,102.12,SOUTH,Telangana,Hyderabad,Credit Card,Completed
+ORD-2026-012208,2026-04-27,CU-01683,Anjali Rao,OFF-PA-0006,Zenix Sticky Notes One,Office Supplies,Paper,1,538.57,430.86,0.20,328.07,102.79,South,Telangana,Warangal,Credit Card,Completed
+ORD-2025-007035,2025-03-07,CU-00243,Diya Reddy,OFF-SU-0003,Urbano Letter Opener Lite,Office Supplies,Supplies,1,1152.18,1094.57,0.05,672.41,422.16,South,Tamil Nadu,Coimbatore,Cash on Delivery,Completed
+ORD-2025-007425,2025-04-16,CU-00503,Ishaan Das,OFF-BI-0002,Solis Presentation Binder Pro,office supplies,Binders,3,155.50,373.20,0.20,264.56,108.64,West,Maharashtra,Mumbai,UPI,Completed
+ORD-2024-004760,2024-07-26,CU-01868,Sneha Nair,TEC-AC-0001,Zenix Webcam Max,Technology,Accessories,2,606.33,727.60,0.40,759.73,-32.13,West,Maharashtra,Pune,UPI,Completed
+ORD-2023-002991,2023-11-23,CU-00173,Vivaan Patel,TEC-PH-0004,Tessera Tablet Prime,Technology,Phones,1,15474.24,13926.82,0.10,13165.13,761.69,West,Maharashtra,Nagpur,Net Banking,Cancelled
+ORD-2025-009762,06/11/2025,CU-00132,Meera Verma,OFF-SU-0006,Urbano Whiteboard Kit One,Office Supplies,Supplies,2,1279.50,2175.15,0.15,1540.35,634.80,North,Punjab,Amritsar,UPI,Completed
+ORD-2025-007460,19/04/2025,CU-00903,Sneha Rao,OFF-BI-0003,Solis Lever Arch File Plus,Office Supplies,Binders,5,174.16,609.56,0.30,507.58,101.98,West,Gujarat,Ahmedabad,UPI,Completed
+ORD-2022-001062,17/12/2022,CU-01828,Anjali Sharma,OFF-AR-0005,Vedic Marker Set Classic,OFFICE SUPPLIES,Art,5,515.10,2060.40,0.20,1483.77,576.63,North,Punjab,Ludhiana,UPI,Completed
+ORD-2026-014410,2026-10-03,CU-00293,Neha Nair,OFF-AR-0003,Tessera Colour Pencils One,Office Supplies,Art,2,196.22,333.57,0.15,219.39,114.18,South,Tamil Nadu,Coimbatore,Wallet,Completed
+ORD-2024-003901,2024-03-28,CU-00139,Aarav Shah,OFF-EN-0004,Pavo Padded Envelope Plus,Office Supplies,Envelopes,1,275.68,220.54,0.20,148.33,72.21,East,Odisha,Bhubaneswar,UPI,Completed
+ORD-2026-012957,2026-06-24,CU-01545,Vikram Das,FUR-FU-0004,  Brightly Desk Lamp Lite  ,Furniture,Furnishings,1,479.38,383.50,0.20,297.97,85.53,Central,Chhattisgarh,Raipur,Credit Card,Completed
+ORD-2025-008556,2025-08-14,CU-01805,Nikhil Malhotra,TEC-MA-0005,Kraftly Label Printer Classic,Technology,Machines,1,18987.30,18987.30,0.00,15509.05,3478.25,East,West Bengal,Kolkata,Credit Card,Completed
+ORD-2023-001550,05/04/2023,CU-01876,Tanvi Chopra,OFF-PA-0004,Urbano Notebook Neo,Office Supplies,Paper,1,134.24,127.53,0.05,79.27,48.26,South,Telangana,Warangal,Cash on Delivery,Completed
+ORD-2025-007266,2025-03-28,CU-01646,Neha Patel,OFF-PA-0004,Urbano Notebook Neo,office supplies,Paper,1,142.69,128.42,0.10,85.55,42.87,West,Gujarat,Ahmedabad,UPI,Completed
+ORD-2024-005956,2024-11-17,CU-01706,Neha Iyer,OFF-AP-0002,Pavo Room Heater Pro,Office Supplies,Appliances,1,1687.35,1518.62,0.10,1163.16,355.46,South,Telangana,Warangal,Net Banking,Completed

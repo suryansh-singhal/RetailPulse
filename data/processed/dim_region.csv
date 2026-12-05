@@ -1,0 +1,36 @@
+region_key,region,state,city
+1,Central,Chhattisgarh,Bilaspur
+2,Central,Chhattisgarh,Raipur
+3,Central,Madhya Pradesh,Bhopal
+4,Central,Madhya Pradesh,Indore
+5,East,Bihar,Gaya
+6,East,Bihar,Patna
+7,East,Odisha,Bhubaneswar
+8,East,Odisha,Cuttack
+9,East,West Bengal,Howrah
+10,East,West Bengal,Kolkata
+11,North,Delhi,Dwarka
+12,North,Delhi,New Delhi
+13,North,Haryana,Faridabad
+14,North,Haryana,Gurugram
+15,North,Haryana,Unknown
+16,North,Punjab,Amritsar
+17,North,Punjab,Ludhiana
+18,North,Uttar Pradesh,Kanpur
+19,North,Uttar Pradesh,Lucknow
+20,North,Uttar Pradesh,Noida
+21,South,Karnataka,Bengaluru
+22,South,Karnataka,Mysuru
+23,South,Kerala,Kochi
+24,South,Kerala,Thiruvananthapuram
+25,South,Tamil Nadu,Chennai
+26,South,Tamil Nadu,Coimbatore
+27,South,Telangana,Hyderabad
+28,South,Telangana,Warangal
+29,West,Gujarat,Ahmedabad
+30,West,Gujarat,Surat
+31,West,Maharashtra,Mumbai
+32,West,Maharashtra,Nagpur
+33,West,Maharashtra,Pune
+34,West,Rajasthan,Jaipur
+35,West,Rajasthan,Jodhpur

@@ -1,0 +1,11 @@
+customer_key,last_order,frequency,monetary,recency_days,r_score,f_score,m_score,segment,rfm_score,customer_name
+1872,2025-07-23,15,898577.5,466,2,5,5,At Risk,255,Rohan Singh
+1675,2025-02-11,15,656749.32,628,2,5,5,At Risk,255,Riya Chopra
+1798,2025-01-16,36,392825.44,654,2,5,5,At Risk,255,Ishaan Gupta
+1643,2024-10-04,18,387628.14,758,1,5,5,At Risk,155,Tanvi Chopra
+626,2026-01-21,38,385202.87,284,2,5,5,At Risk,255,Aditya Shah
+1608,2023-11-23,15,373792.5,1074,1,5,5,At Risk,155,Vikram Chopra
+111,2024-06-03,9,357996.67,881,1,4,5,At Risk,145,Aditya Bose
+1707,2026-02-23,12,339966.44,251,2,5,5,At Risk,255,Nikhil Singh
+1103,2025-04-07,17,330118.9,573,2,5,5,At Risk,255,Kabir Rao
+464,2025-10-23,19,318996.41,374,2,5,5,At Risk,255,Priya Joshi
