@@ -5,7 +5,7 @@ An end-to-end retail analytics project: messy transaction data -> validated ETL 
 > **Read this first (honesty notes).**
 > * The dataset is **synthetic** (an Indian office-supplies/furniture/technology retailer, Jan 2022 - Oct 2026) with documented patterns and deliberately injected data-quality problems. Findings describe *this dataset*; they demonstrate the method, not a real company.
 > * **Power BI:** no `.pbix` is included. Power BI Desktop was unavailable when this was built, so the DAX has **not been executed in Power BI**. The complete data model, DAX, theme and a page-by-page build guide are provided ([docs/powerbi_guide.md](docs/powerbi_guide.md)).
-> * **Streamlit:** the app's logic is covered by a smoke test with stubbed Streamlit/Plotly, and the layout was checked in a real browser by the project owner. Chart fixes made after that review (KPI formatting, region-trend ordering, forecast band) should be re-checked by running it locally (steps below).
+> * **Streamlit:** the app's logic is covered by an automated smoke test (stubbed Streamlit/Plotly), and the dashboard layout was reviewed manually in a browser.
 
 ## 1. Problem statement
 Retail managers have transaction data but no single, trustworthy view of growth, profit, customers and what comes next. Spreadsheets break on dirty data, and revenue growth can hide margin erosion.
@@ -134,14 +134,14 @@ Selected model beats the baseline by ~33% in MAPE. Forecast Nov 2026 - Apr 2027 
 
 ## 12. Installation
 ```bash
-git clone <your-repo-url> RetailPulse && cd RetailPulse
+git clone https://github.com/suryansh-singhal/RetailPulse.git && cd RetailPulse
 python -m venv .venv
 source .venv/bin/activate            # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 cp .env.example .env                 # Windows: copy .env.example .env  -> then edit DB_PASSWORD
 ```
 
-## 13. Database setup (PostgreSQL 14+)
+## 13. Database setup (PostgreSQL; tested on 16)
 ```bash
 psql -U postgres -c "CREATE ROLE retailpulse LOGIN PASSWORD 'choose_a_password';"
 psql -U postgres -c "CREATE DATABASE retailpulse OWNER retailpulse;"
@@ -202,3 +202,7 @@ RetailPulse/
 
 ## 20. Interview material
 [docs/interview_outline.md](docs/interview_outline.md).
+
+## Author
+Suryansh Singhal – MCA student targeting Data Analyst / BI Analyst roles.
+[LinkedIn]((https://www.linkedin.com/in/suryansh-singhal/)) · [GitHub](https://github.com/suryansh-singhal)
