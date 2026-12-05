@@ -205,4 +205,4 @@ RetailPulse/
 
 ## Author
 Suryansh Singhal – MCA student targeting Data Analyst / BI Analyst roles.
-[LinkedIn]((https://www.linkedin.com/in/suryansh-singhal/)) · [GitHub](https://github.com/suryansh-singhal)
+[LinkedIn]([<your-linkedin-url>](https://www.linkedin.com/in/suryansh-singhal/)) · [GitHub](https://github.com/suryansh-singhal)
