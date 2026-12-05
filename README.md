@@ -1,5 +1,7 @@
 # RetailPulse - Retail Sales & Business Intelligence Platform
 
+![RetailPulse dashboard](docs/images/streamlit_overview.png)
+
 An end-to-end retail analytics project: messy transaction data -> validated ETL -> PostgreSQL star schema -> advanced SQL, RFM customer segmentation and sales forecasting -> Power BI / Streamlit dashboards and **data-generated** business recommendations.
 
 > **Read this first (honesty notes).**
@@ -87,26 +89,13 @@ Techniques: CTEs, window functions (LAG, SUM OVER, RANK/ROW_NUMBER, NTILE, movin
 | Streamlit app | `dashboards/streamlit_app.py`: KPI cards with period-over-period deltas, trends, products, regions, RFM, forecast, data explorer, sidebar filters. Reads PostgreSQL, falls back to CSV. |
 
 ### Streamlit dashboard
-| Revenue trend | Products |
-|---|---|
-| ![Revenue trend](docs/images/streamlit_revenue_trend.png) | ![Products](docs/images/streamlit_products.png) |
+**Products: revenue and margin by category**
 
-| Regions | Customer segments (RFM) |
-|---|---|
-| ![Regions](docs/images/streamlit_regions.png) | ![RFM](docs/images/streamlit_rfm.png) |
+![Products](docs/images/streamlit_products.png)
 
-| Forecast | Data explorer |
-|---|---|
-| ![Forecast](docs/images/streamlit_forecast.png) | ![Data explorer](docs/images/streamlit_data_explorer.png) |
+**Forecast: model comparison against the baseline**
 
-Power BI screenshots (add yours after building the report): `docs/images/powerbi_executive_overview.png`, `docs/images/powerbi_customer_analytics.png`.
-
-Generated charts (`visualizations/`, 15 PNGs), e.g.:
-
-![Revenue and profit](visualizations/01_revenue_profit_trend.png)
-![Discount vs margin](visualizations/06_discount_vs_margin.png)
-![RFM segments](visualizations/11_rfm_segments.png)
-![Forecast](visualizations/14_sales_forecast.png)
+![Forecast](docs/images/streamlit_forecast_backtest.png)
 
 ## 10. Key findings (computed from the data - see [docs/business_insights.md](docs/business_insights.md))
 Headline (Jan 2022 - Oct 2026, completed orders): revenue **₹14.78 crore**, profit **₹1.86 crore** (margin **12.6%**), **13,442** orders, **1,897** customers, AOV **₹10,993**.
