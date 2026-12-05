@@ -1,5 +1,7 @@
 # RetailPulse - Retail Sales & Business Intelligence Platform
 
+![CI](https://github.com/suryansh-singhal/RetailPulse/actions/workflows/ci.yml/badge.svg)
+
 ![RetailPulse dashboard](docs/images/streamlit_overview.png)
 
 An end-to-end retail analytics project: messy transaction data -> validated ETL -> PostgreSQL star schema -> advanced SQL, RFM customer segmentation and sales forecasting -> Power BI / Streamlit dashboards and **data-generated** business recommendations.
@@ -195,3 +197,6 @@ RetailPulse/
 ## Author
 Suryansh Singhal – MCA student targeting Data Analyst / BI Analyst roles.
 [LinkedIn](https://www.linkedin.com/in/suryansh-singhal/) · [GitHub](https://github.com/suryansh-singhal)
+
+## License
+MIT. See [LICENSE](LICENSE).
